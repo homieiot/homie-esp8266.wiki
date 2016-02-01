@@ -1,1 +1,1 @@
-Welcome to the homie-esp8266 wiki!
+Welcome to the Homie for ESP8266 Wiki. This will help you to understand the framwework and to use it in an effective manner.
