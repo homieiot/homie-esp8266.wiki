@@ -1,1 +1,3 @@
-Welcome to the Homie for ESP8266 Wiki. This will help you to understand the framwework and to use it in an effective manner.
+## Moved to [/docs](https://github.com/marvinroger/homie-esp8266/tree/master/docs)
+
+The documentation for the framework is now part of the repository.
