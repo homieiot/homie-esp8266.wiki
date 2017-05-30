@@ -1,1 +1,1 @@
-## Moved to https://homie-esp8266.readme.io/
+## Moved to http://marvinroger.github.io/homie-esp8266/
