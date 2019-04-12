@@ -27,6 +27,6 @@ Other proposal:
 
 # Open tasks
 
-[ ] close discussion about branch/merge strategies
-[ ] assign issues to the corresponding versions
-[ ] move development focus to `V3.0` (only hotfixes on `V2.x`)
+* [ ] close discussion about branch/merge strategies
+* [ ] assign issues to the corresponding versions
+* [ ] move development focus to `V3.0` (only hotfixes on `V2.x`)
