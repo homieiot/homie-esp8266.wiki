@@ -16,5 +16,17 @@ Overview of tasks to be done to clean up the project and improve versioning/rele
 
 # Strategies
 
+Strategy to simplify the branches and versions: 
+
 * Merge `develop`, `V2.1`, and any relevant PRs into a `V2.2` branch
 * Move `develop-V3` to `develop` and rebase it over `V3.0`
+
+Other proposal:
+
+* For continuing development of V3.0 continue to use `develop-v3`
+
+# Open tasks
+
+[ ] close discussion about branch/merge strategies
+[ ] assign issues to the corresponding versions
+[ ] move development focus to `V3.0` (only hotfixes on `V2.x`)
