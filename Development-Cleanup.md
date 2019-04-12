@@ -30,3 +30,10 @@ Other proposal:
 * [ ] close discussion about branch/merge strategies
 * [ ] assign issues to the corresponding versions
 * [ ] move development focus to `V3.0` (only hotfixes on `V2.x`)
+
+
+# Required Hotfixes
+
+Wich issues have to be solved in `V2.x`before focus on `V3.x`?
+
+* TBD
