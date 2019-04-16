@@ -34,6 +34,6 @@ Other proposal:
 
 # Required Hotfixes
 
-Wich issues have to be solved in `V2.x`before focus on `V3.x`?
+Which issues have to be solved in `V2.x`before focus on `V3.x`?
 
 * TBD
