@@ -5,7 +5,8 @@ Unordered list of projects using **Homie-ESP8266**:
 - [homie-sonof](https://github.com/luebbe/homie-sonoff): Homie firmware for a Sonoff ESP8266 wifi relay
 - [homie-ot](https://github.com/luebbe/homie-ota): Basic OTA example using Homie and ArduinoOTA
 - [homie-h80](https://github.com/luebbe/homie-h801): Homie node for a H801 five channel RGBWW LED controller
-- [homie-nodes](https://github.com/unaiur/homie-nodes): Abstract classes to represent differnt types of Homie nodes
+- [homie-nodes](https://github.com/unaiur/homie-nodes): Abstract classes to represent different types of Homie nodes
+- [homie-esp8266-nodes](https://github.com/timpur/homie-esp8266-nodes): Nodes for Homie devices
 - [mqtt-433mhz-gateway-homie](https://github.com/mhaack/mqtt-433mhz-gateway-homie): 433Mhz <-> MQTT gateway for smart home 🏡 automation
 - [sonoff-homie](https://github.com/enc-X/sonoff-homie): Homie based software for Sonoff module
 - [mqtt-rflink-bridge](https://github.com/enc-X/mqtt-rflink-bridge): Homie based bridge between MQTT and RFlink module
