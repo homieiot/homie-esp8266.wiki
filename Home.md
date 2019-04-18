@@ -1,1 +1,1 @@
-## Moved to https://homieiot.github.io/homie-esp8266/
+Documentation: https://homieiot.github.io/homie-esp8266/
