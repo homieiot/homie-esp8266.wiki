@@ -10,7 +10,7 @@ Overview of tasks to be done to clean up the project and improve versioning/rele
 | `develop-v3` | Development branch of version 3.x      |                                           |
 | `v2.1`       | version 2.1                            |                                           |
 | `v2.2`       | version 2.2                            |                                           |
-| `fix-docs`   | Branch of @timpur & @marvinroger (?)   | TODO: could this be merged to `develop`?  |
+| `fix-docs`   | Branch of @timpur & @marvinroger (?)   | TODO: could this be merged to `develop`? **DELETE?!** |
 | `circleci`   | Branch of @marvinroger                 | TODO: shall we delete or merge?           |
 
 
