@@ -9,9 +9,9 @@ List of maintainer of **Homie-ESP8266**:
 |                                                   |                                                     |              |
 |                                                   |                                                     |              |
 |                                                   |                                                     |              |
-|                                                   |                                                     |              |
+| [Stephan Strittmatter](https://github.com/stritti)| improve documentations, scan old issues             | Feb 2019     |
 
 
 # Contributions Welcome
 
-There are a lot more [contributors](https://github.com/homieiot/homie-esp8266/graphs/contributors) supporting this project. Many thanks for supporting the community. Feel free to support too.
+There are a lot more [contributors](https://github.com/homieiot/homie-esp8266/graphs/contributors) supporting this project. Many thanks for supporting the community. Feel free to support.
