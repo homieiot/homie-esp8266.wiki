@@ -36,4 +36,5 @@ Other proposal:
 
 Which issues have to be solved in `V2.x`before focus on `V3.x`?
 
+* https://github.com/homieiot/homie-esp8266/pull/458 
 * TBD
