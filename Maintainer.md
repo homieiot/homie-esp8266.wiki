@@ -7,6 +7,7 @@ List of maintainer of **Homie-ESP8266**:
 | [Tim P](https://github.com/timpur)                |                                                     | Nov 2017     |
 | [Ivan Kravets](https://github.com/ivankravets)    |                                                     | Jan 2016     |
 | [Marcus Klein](https://github.com/kleini)         | pull request review, intermediate C++ skills        | Dec 2018     |
+| [Lübbe Onken](https://github.com/kleini)          | pull request, review, intermediate C++ skills       | May 2017     |
 |                                                   |                                                     |              |
 |                                                   |                                                     |              |
 | [Stephan Strittmatter](https://github.com/stritti)| improve documentations, scan old issues             | Feb 2019     |
